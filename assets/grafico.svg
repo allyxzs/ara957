@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="640" viewBox="0 0 820 640">
+<rect width="100%" height="100%" fill="#7fae5a"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="21" fill="#17300f">ARA 957 · Rota simulada sobre o bairro fictício</text>
+<text x="24" y="56" font-family="monospace" font-size="12" fill="#274a18">distância 1773.6 m · tempo 151.3 s · bateria 92% → 70.1% · SIMULAÇÃO, sem drone real</text>
+<rect x="52" y="84" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="64" y="94" width="34" height="26" fill="#c96f4a"/>
+<rect x="110" y="128" width="34" height="26" fill="#d9a05b"/>
+<circle cx="134" cy="102" r="9" fill="#4e7d34"/>
+<rect x="52" y="188" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="64" y="198" width="34" height="26" fill="#c96f4a"/>
+<rect x="110" y="232" width="34" height="26" fill="#d9a05b"/>
+<circle cx="134" cy="206" r="9" fill="#4e7d34"/>
+<rect x="52" y="292" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="64" y="302" width="34" height="26" fill="#c96f4a"/>
+<rect x="110" y="336" width="34" height="26" fill="#d9a05b"/>
+<circle cx="134" cy="310" r="9" fill="#4e7d34"/>
+<rect x="52" y="396" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="64" y="406" width="34" height="26" fill="#c96f4a"/>
+<rect x="110" y="440" width="34" height="26" fill="#d9a05b"/>
+<circle cx="134" cy="414" r="9" fill="#4e7d34"/>
+<rect x="52" y="500" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="64" y="510" width="34" height="26" fill="#c96f4a"/>
+<rect x="110" y="544" width="34" height="26" fill="#d9a05b"/>
+<circle cx="134" cy="518" r="9" fill="#4e7d34"/>
+<rect x="174" y="84" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="186" y="94" width="34" height="26" fill="#c96f4a"/>
+<rect x="232" y="128" width="34" height="26" fill="#d9a05b"/>
+<circle cx="256" cy="102" r="9" fill="#4e7d34"/>
+<rect x="174" y="188" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="186" y="198" width="34" height="26" fill="#c96f4a"/>
+<rect x="232" y="232" width="34" height="26" fill="#d9a05b"/>
+<circle cx="256" cy="206" r="9" fill="#4e7d34"/>
+<rect x="174" y="292" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="186" y="302" width="34" height="26" fill="#c96f4a"/>
+<rect x="232" y="336" width="34" height="26" fill="#d9a05b"/>
+<circle cx="256" cy="310" r="9" fill="#4e7d34"/>
+<rect x="174" y="396" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="186" y="406" width="34" height="26" fill="#c96f4a"/>
+<rect x="232" y="440" width="34" height="26" fill="#d9a05b"/>
+<circle cx="256" cy="414" r="9" fill="#4e7d34"/>
+<rect x="174" y="500" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="186" y="510" width="34" height="26" fill="#c96f4a"/>
+<rect x="232" y="544" width="34" height="26" fill="#d9a05b"/>
+<circle cx="256" cy="518" r="9" fill="#4e7d34"/>
+<rect x="296" y="84" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="308" y="94" width="34" height="26" fill="#c96f4a"/>
+<rect x="354" y="128" width="34" height="26" fill="#d9a05b"/>
+<circle cx="378" cy="102" r="9" fill="#4e7d34"/>
+<rect x="296" y="188" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="308" y="198" width="34" height="26" fill="#c96f4a"/>
+<rect x="354" y="232" width="34" height="26" fill="#d9a05b"/>
+<circle cx="378" cy="206" r="9" fill="#4e7d34"/>
+<rect x="296" y="292" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="308" y="302" width="34" height="26" fill="#c96f4a"/>
+<rect x="354" y="336" width="34" height="26" fill="#d9a05b"/>
+<circle cx="378" cy="310" r="9" fill="#4e7d34"/>
+<rect x="296" y="396" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="308" y="406" width="34" height="26" fill="#c96f4a"/>
+<rect x="354" y="440" width="34" height="26" fill="#d9a05b"/>
+<circle cx="378" cy="414" r="9" fill="#4e7d34"/>
+<rect x="296" y="500" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="308" y="510" width="34" height="26" fill="#c96f4a"/>
+<rect x="354" y="544" width="34" height="26" fill="#d9a05b"/>
+<circle cx="378" cy="518" r="9" fill="#4e7d34"/>
+<rect x="418" y="84" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="430" y="94" width="34" height="26" fill="#c96f4a"/>
+<rect x="476" y="128" width="34" height="26" fill="#d9a05b"/>
+<circle cx="500" cy="102" r="9" fill="#4e7d34"/>
+<rect x="418" y="188" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="430" y="198" width="34" height="26" fill="#c96f4a"/>
+<rect x="476" y="232" width="34" height="26" fill="#d9a05b"/>
+<circle cx="500" cy="206" r="9" fill="#4e7d34"/>
+<rect x="418" y="292" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="430" y="302" width="34" height="26" fill="#c96f4a"/>
+<rect x="476" y="336" width="34" height="26" fill="#d9a05b"/>
+<circle cx="500" cy="310" r="9" fill="#4e7d34"/>
+<rect x="418" y="396" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="430" y="406" width="34" height="26" fill="#c96f4a"/>
+<rect x="476" y="440" width="34" height="26" fill="#d9a05b"/>
+<circle cx="500" cy="414" r="9" fill="#4e7d34"/>
+<rect x="418" y="500" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="430" y="510" width="34" height="26" fill="#c96f4a"/>
+<rect x="476" y="544" width="34" height="26" fill="#d9a05b"/>
+<circle cx="500" cy="518" r="9" fill="#4e7d34"/>
+<rect x="540" y="84" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="552" y="94" width="34" height="26" fill="#c96f4a"/>
+<rect x="598" y="128" width="34" height="26" fill="#d9a05b"/>
+<circle cx="622" cy="102" r="9" fill="#4e7d34"/>
+<rect x="540" y="188" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="552" y="198" width="34" height="26" fill="#c96f4a"/>
+<rect x="598" y="232" width="34" height="26" fill="#d9a05b"/>
+<circle cx="622" cy="206" r="9" fill="#4e7d34"/>
+<rect x="540" y="292" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="552" y="302" width="34" height="26" fill="#c96f4a"/>
+<rect x="598" y="336" width="34" height="26" fill="#d9a05b"/>
+<circle cx="622" cy="310" r="9" fill="#4e7d34"/>
+<rect x="540" y="396" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="552" y="406" width="34" height="26" fill="#c96f4a"/>
+<rect x="598" y="440" width="34" height="26" fill="#d9a05b"/>
+<circle cx="622" cy="414" r="9" fill="#4e7d34"/>
+<rect x="540" y="500" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="552" y="510" width="34" height="26" fill="#c96f4a"/>
+<rect x="598" y="544" width="34" height="26" fill="#d9a05b"/>
+<circle cx="622" cy="518" r="9" fill="#4e7d34"/>
+<rect x="662" y="84" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="674" y="94" width="34" height="26" fill="#c96f4a"/>
+<rect x="720" y="128" width="34" height="26" fill="#d9a05b"/>
+<circle cx="744" cy="102" r="9" fill="#4e7d34"/>
+<rect x="662" y="188" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="674" y="198" width="34" height="26" fill="#c96f4a"/>
+<rect x="720" y="232" width="34" height="26" fill="#d9a05b"/>
+<circle cx="744" cy="206" r="9" fill="#4e7d34"/>
+<rect x="662" y="292" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="674" y="302" width="34" height="26" fill="#c96f4a"/>
+<rect x="720" y="336" width="34" height="26" fill="#d9a05b"/>
+<circle cx="744" cy="310" r="9" fill="#4e7d34"/>
+<rect x="662" y="396" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="674" y="406" width="34" height="26" fill="#c96f4a"/>
+<rect x="720" y="440" width="34" height="26" fill="#d9a05b"/>
+<circle cx="744" cy="414" r="9" fill="#4e7d34"/>
+<rect x="662" y="500" width="104" height="86" fill="#8fbc68" stroke="#5d8440" stroke-width="2"/>
+<rect x="674" y="510" width="34" height="26" fill="#c96f4a"/>
+<rect x="720" y="544" width="34" height="26" fill="#d9a05b"/>
+<circle cx="744" cy="518" r="9" fill="#4e7d34"/>
+<circle cx="497.6" cy="211.6" r="97.4" fill="#c0392b" fill-opacity="0.28" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="497.6" y="215.6" text-anchor="middle" font-family="monospace" font-size="11" fill="#7b1d12">Torre de antena (fictícia)</text>
+<circle cx="273.7" cy="238.7" r="68.2" fill="#c0392b" fill-opacity="0.28" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="273.7" y="242.7" text-anchor="middle" font-family="monospace" font-size="11" fill="#7b1d12">Obra com guindaste (fictícia)</text>
+<polyline points="117.9,518.7 244.5,374.2 393.4,275.7 332.1,130.3 520.0,68.9 663.2,175.5 585.3,464.5 117.9,518.7" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="117.9,518.7 244.5,374.2 393.4,275.7 332.1,130.3 520.0,68.9 663.2,175.5 585.3,464.5 117.9,518.7" fill="none" stroke="#173a5e" stroke-width="2.5" stroke-dasharray="9 6" stroke-linejoin="round"/>
+<circle cx="117.9" cy="518.7" r="8" fill="#173a5e" stroke="#fff" stroke-width="2"/>
+<text x="117.9" y="522.7" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">0</text>
+<text x="129.9" y="508.7" font-family="Georgia,serif" font-size="12" fill="#17300f">Base do telhado</text>
+<circle cx="244.5" cy="374.2" r="8" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="244.5" y="378.2" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">1</text>
+<text x="256.5" y="364.2" font-family="Georgia,serif" font-size="12" fill="#17300f">Mercadinho Central</text>
+<circle cx="393.4" cy="275.7" r="8" fill="#e67e22" stroke="#fff" stroke-width="2"/>
+<text x="393.4" y="279.7" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">2</text>
+<text x="405.4" y="265.7" font-family="Georgia,serif" font-size="12" fill="#17300f">Contorno de Obra com guindaste (fictícia)</text>
+<circle cx="332.1" cy="130.3" r="8" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="332.1" y="134.3" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">3</text>
+<text x="344.1" y="120.3" font-family="Georgia,serif" font-size="12" fill="#17300f">Padaria da esquina</text>
+<circle cx="520.0" cy="68.9" r="8" fill="#e67e22" stroke="#fff" stroke-width="2"/>
+<text x="520.0" y="72.9" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">4</text>
+<text x="532.0" y="58.9" font-family="Georgia,serif" font-size="12" fill="#17300f">Contorno de Torre de antena (fictícia)</text>
+<circle cx="663.2" cy="175.5" r="8" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="663.2" y="179.5" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">5</text>
+<text x="675.2" y="165.5" font-family="Georgia,serif" font-size="12" fill="#17300f">Farmácia do bairro</text>
+<circle cx="585.3" cy="464.5" r="8" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="585.3" y="468.5" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">6</text>
+<text x="597.3" y="454.5" font-family="Georgia,serif" font-size="12" fill="#17300f">Escola municipal</text>
+<circle cx="117.9" cy="518.7" r="8" fill="#173a5e" stroke="#fff" stroke-width="2"/>
+<text x="117.9" y="522.7" text-anchor="middle" font-family="monospace" font-size="10" fill="#fff">7</text>
+<text x="129.9" y="508.7" font-family="Georgia,serif" font-size="12" fill="#17300f">Retorno: Base do telhado</text>
+<text x="24" y="624" font-family="monospace" font-size="11" fill="#274a18">vento fictício (-2.5, 1) m/s · reserva de retorno 20% · modelo de brinquedo rotulado</text>
+</svg>
